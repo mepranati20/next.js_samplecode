@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-// import Navbar from "../components/Navbar";
+import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 const geistSans = Geist({
@@ -30,10 +30,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased text-gray-800 overflow-x-hidden min-h-screen`}
       >
-        {/* <Navbar /> */}
+        <Navbar /> 
 
-        {/* Main content area */}
-        <main className="min-h-screen max-w-6xl mx-auto w-full px-6 py-6">
+            <main className="min-h-screen max-w-6xl mx-auto w-full px-6 py-6">
           {children}
         </main>
 
@@ -42,3 +41,4 @@ export default function RootLayout({
     </html>
   );
 }
+      
